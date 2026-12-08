@@ -58,14 +58,14 @@ index.html
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Darshini Shopping Store</title>
+    <title>Yadhav Shopping Store</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <header>
-        <h1>Darshini Store</h1>
+        <h1>Yadhav Store</h1>
         <p>Your Online Shopping Destination</p>
     </header>
 
@@ -78,7 +78,7 @@ index.html
     </nav>
 
     <section id="home" class="home">
-        <h2>Welcome to Darshini Store!</h2>
+        <h2>Welcome to Yadhav Store!</h2>
         <p>Shop your favourite products at the best prices.</p>
         <button>Shop Now</button>
     </section>
@@ -114,13 +114,13 @@ index.html
 
     <section id="about">
         <h2>About Us</h2>
-        <p>Darshini Store provides quality products at affordable prices.
+        <p>Yadhav Store provides quality products at affordable prices.
         Our goal is to make online shopping easy and enjoyable.</p>
     </section>
 
     <section id="contact">
         <h2>Contact Us</h2>
-        <p>Email: darshinistore@gmail.com</p>
+        <p>Email: Yadhavstore@gmail.com</p>
         <p>Phone: 9876543210</p>
     </section>
 
@@ -133,7 +133,7 @@ index.html
 
     <footer>
         <p>Follow Us: Instagram | Facebook | YouTube</p>
-        <p>© 2026 Darshini Store. All Rights Reserved.</p>
+        <p>© 2026 Yadhav Store. All Rights Reserved.</p>
     </footer>
 
 </body>
@@ -245,7 +245,7 @@ footer {
 
 ## OUTPUT
 
-<img width="1885" height="1012" alt="Screenshot 2026-11-20 152204" src="https://github.com/user-attachments/assets/fcbe0251-5413-4364-9d2b-6c74c5d12b07" />
+<img width="1712" height="919" alt="image" src="https://github.com/user-attachments/assets/b9dd3edb-3612-45ef-82d5-507cd39ac75c" />
 
 ## RESULT
 The program for creating commercial website using CSS Flexbox is executed successfully.
